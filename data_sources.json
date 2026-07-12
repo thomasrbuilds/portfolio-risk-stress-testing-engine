@@ -1,0 +1,44 @@
+[
+  {
+    "model_label": "BTC",
+    "source_symbol": "BTC-USD",
+    "description": "Bitcoin (BTC-USD)",
+    "source_url": "https://www.digrin.com/stocks/detail/BTC-USD/price"
+  },
+  {
+    "model_label": "MSTR",
+    "source_symbol": "MSTR",
+    "description": "Strategy Inc. (MSTR)",
+    "source_url": "https://www.digrin.com/stocks/detail/MSTR/price"
+  },
+  {
+    "model_label": "SPY",
+    "source_symbol": "SPY",
+    "description": "SPDR S&P 500 ETF Trust",
+    "source_url": "https://www.digrin.com/stocks/detail/SPY/price"
+  },
+  {
+    "model_label": "QQQ",
+    "source_symbol": "QQQ",
+    "description": "Invesco QQQ Trust",
+    "source_url": "https://www.digrin.com/stocks/detail/QQQ/price"
+  },
+  {
+    "model_label": "GLD",
+    "source_symbol": "GLD",
+    "description": "SPDR Gold Shares",
+    "source_url": "https://www.digrin.com/stocks/detail/GLD/price"
+  },
+  {
+    "model_label": "IEF",
+    "source_symbol": "IEF",
+    "description": "iShares 7-10 Year Treasury Bond ETF",
+    "source_url": "https://www.digrin.com/stocks/detail/IEF/price"
+  },
+  {
+    "model_label": "CASH",
+    "source_symbol": "BIL",
+    "description": "SPDR 1-3 Month T-Bill ETF (cash proxy)",
+    "source_url": "https://www.digrin.com/stocks/detail/BIL/price"
+  }
+]
